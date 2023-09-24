@@ -1,6 +1,6 @@
 ## Mods
 - [Lightning Bolt Glass](./Lightning_Bolt_Glass)
-- [Armor Stand Poses](./Armorstand_Poses)
+- [Armor Stand Poses](./Armor_Stand_Poses)
 
 ## Undocumented
 - [Basalt Blocks](./Basalt_Blocks)
