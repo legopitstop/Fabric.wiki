@@ -1,9 +1,12 @@
 ## Mods
+- [Lightning Bolt Glass](./Lightning_Bolt_Glass)
+- [Armor Stand Poses](./Armorstand_Poses)
+
+## Undocumented
 - [Basalt Blocks](./Basalt_Blocks)
 - [Bright](./Bright)
 - [Canned](./Canned)
 - [Construction Blocks](./Construction_Blocks)
-- [Lightning Bolt Glass](./Lightning_Bolt_Glass)
 - [Minecoin](./Minecoin)
 - [More Blocks](./More_Blocks)
 - [More Gold](./More_Gold)
