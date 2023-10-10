@@ -1,6 +1,9 @@
 ## Fulgurites
 > Fulgurites are natural glass tubes or crusts that are formed when lightning strikes the ground. The word fulgurite comes from the Latin word fulgur, which means lightning. The shape of a fulgurite mimics the path of the lightning bolt as it disperses into the ground. 
 
+## Built-in Fulgurites
+Lightning bolt glass comes with 2 fulgurites. One for converting Sand -> Glass and another for converting Red Sand -> Orange Stained Glass. You can find the code [here](https://github.com/legopitstop/Fabric/tree/main/Lightning_Bolt_Glass/src/main/resources/data/lightning_glass/fulgurites)
+
 ## Custom Fulgurites
 Lightning Bolt Glass supports data-driven Fulgurites letting you create your own!
 
