@@ -13,18 +13,64 @@ Lightning Bolt Glass supports data-driven Fulgurites letting you create your own
 
 | Name | Type | Description |
 |--|--|--|
-|`source`| String or [Block Predicate](bBlock-predicate) | The block to test for.|
-|`result`| String or [Block Object](#block-object)| The block to place|
-|`function`| String | ID of the function to call. **(Not Implemented)** |
+|`type`| [Types](#fulgurite-types)| Type of fulgurite to generate.|
+|`predicate`| [Block Predicate](#Block-predicate) | The block to test for.|
+|`block`| [Block](#block)| The block to place|
+
+### Fulgurite Types
+"minecraft:root_system"
+
+If `predicate` passes create a root system using `block` with `placement_attempts`, `column_max_height`, and `radius`.
+
+#### Additional Properties
+
+| Name | Type | Default | Description |
+|--|--|--|--|
+|`placement_attempts`| Integer | 20 | The number of times to attempt to place this block. |
+|`column_max_height`| Integer | 100 | The max height of the root system. |
+|`radius`| Integer | 3 | The radius of the root system. |
+
+"minecraft:replace_single_block"
+
+If `predicate` passes replace a single block where the lightning hit with `block`. This is the legacy behavior for fulgurites.
 
 ### Block Predicate
 |Name|Type|Description|
 |--|--|--|
-|`block`|String|ID of the block. Default: "minecraft:air"|
-|`properties`|Object|A map of all Property-Value that must match. **(Not Implemented)**|
-|`nbt`| String | NBT data to match. **(Not Implemented)** |
+|`tag`|String|A block tag to match.|
+|`blocks`|List| A list of block ID's to match.|
+|`state`| Object| A map of each Property-Value that must match |
+|`nbt`| String | NBT data to match. |
 
-### Block Object
+### Block
 |Name|Type|Description|
 |--|--|--|
-|`block`|String|ID of the block. Default: "minecraft:glass"|
+|`Name`|String|ID of the block.|
+|`Properties`|Object| A map of all Property-Value to set.|
+
+## Examples
+When lightning hits any log type it will create a root system of coal blocks replacing any log type.
+```json
+{
+  "type": "minecraft:root_system",
+  "placement_attempts": 20,
+  "radius": 3,
+  "column_max_height": 50,
+  "predicate": { "tag": "minecraft:logs" },
+  "block": { "Name": "minecraft:coal_block" }
+}
+```
+
+When lightning hits Orange Concrete Powder it will replace it with Orange Stained Glass.
+```json
+{
+  "type": "minecraft:replace_single_block",
+  "predicate": {
+      "blocks": ["minecraft:orange_concrete_powder"]
+  },
+  "block": {
+    "Name": "minecraft:orange_stained_glass"
+  }
+}
+```
+
