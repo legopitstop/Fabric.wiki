@@ -30,6 +30,8 @@ Armor Stand Poses supports data-driven Poses letting you create your own!
 ## Built-in poses
 You can override built-in poses by creating a new pose file in the same namespace and path which will replace it. Below you can find a list of these paths.
 
+[Source code](https://github.com/legopitstop/Fabric/tree/main/Armorstand_Poses/src/main/resources/data/minecraft/poses) for all built-in poses.
+
 All built-in poses are in the "minecraft" namespace.
 | Name | Power | Name| Description |
 |--|--|--|--|
