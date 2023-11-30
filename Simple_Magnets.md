@@ -1,15 +1,93 @@
 ## Blocks
 
-1. Iron Magnet Block
-1. Gold Magnet Block
-1. Copper Magnet Block
-1. Diamond Magnet Block
-1. Netherite Magnet Block
+### Iron Magnet Block
+
+| Name | Value |
+| -- | -- |
+| Blast resistance | ? |
+| Hardness | ? |
+| Luminous | ? |
+| Transparent  | ? |
+| Flammable| ? |
+| Catches fire from lava| ? |
+
+### Gold Magnet Block
+
+| Name | Value |
+| -- | -- |
+| Blast resistance | ? |
+| Hardness | ? |
+| Luminous | ? |
+| Transparent  | ? |
+| Flammable| ? |
+| Catches fire from lava| ? |
+
+### Copper Magnet Block
+
+| Name | Value |
+| -- | -- |
+| Blast resistance | ? |
+| Hardness | ? |
+| Luminous | ? |
+| Transparent  | ? |
+| Flammable| ? |
+| Catches fire from lava| ? |
+
+### Diamond Magnet Block
+
+| Name | Value |
+| -- | -- |
+| Blast resistance | ? |
+| Hardness | ? |
+| Luminous | ? |
+| Transparent  | ? |
+| Flammable| ? |
+| Catches fire from lava| ? |
+
+### Netherite Magnet Block
+
+| Name | Value |
+| -- | -- |
+| Blast resistance | ? |
+| Hardness | ? |
+| Luminous | ? |
+| Transparent  | ? |
+| Flammable| ? |
+| Catches fire from lava| ? |
 
 ## Items
 
-1. Iron Magnet
-1. Gold Magnet
-1. Copper Magnet
-1. Diamond Magnet
-1. Netherite Magnet
+### Iron Magnet
+
+| Name | Value |
+| -- | -- |
+| Durability | ? |
+| Stackable | no |
+
+### Gold Magnet
+
+| Name | Value |
+| -- | -- |
+| Durability | ? |
+| Stackable | no |
+
+### Copper Magnet
+
+| Name | Value |
+| -- | -- |
+| Durability | ? |
+| Stackable | no |
+
+### Diamond Magnet
+
+| Name | Value |
+| -- | -- |
+| Durability | ? |
+| Stackable | no |
+
+### Netherite Magnet
+
+| Name | Value |
+| -- | -- |
+| Durability | ? |
+| Stackable | no |
