@@ -1,3 +1,5 @@
+> This page describes the new version of fulgurites (v1.1.0+)! For older formats (v1.0.0) see [Lightning Bolt Glass Legacy](./Lightning_Bolt_Glass_Legacy)
+
 ## Fulgurites
 > Fulgurites are natural glass tubes or crusts that are formed when lightning strikes the ground. The word fulgurite comes from the Latin word fulgur, which means lightning. The shape of a fulgurite mimics the path of the lightning bolt as it disperses into the ground. 
 
