@@ -1,5 +1,7 @@
 ## Blocks
 
+The following are available in Carved, Jack o'Lantern, and Soul Jack o'Lantern variants.
+
 1. Creeper
 1. Flower
 1. Ghast
