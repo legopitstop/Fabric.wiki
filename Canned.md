@@ -1,4 +1,7 @@
 ## Supported Foods
+
+### Vanilla Minecraft
+
 1. Apple
 1. Baked Potato
 1. Beetroot
@@ -33,3 +36,7 @@
 1. Suspicious Stew
 1. Sweet Berries
 1. Tropical Fish
+
+### Modded Foods
+
+Does not support any mods at this time.
